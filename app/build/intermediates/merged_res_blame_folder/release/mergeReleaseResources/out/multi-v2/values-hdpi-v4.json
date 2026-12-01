@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.agcst.nexus.app-mergeReleaseResources-65:/values-hdpi-v4/values-hdpi-v4.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\abhin\\.gradle\\caches\\9.6.0\\transforms\\bbf7ff5224375788052fba3de9aa9d39\\transformed\\appcompat-1.8.0\\res\\values-hdpi-v4\\values-hdpi-v4.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "13",
+                        "endOffsets": "327"
+                    }
+                }
+            ]
+        }
+    ]
+}

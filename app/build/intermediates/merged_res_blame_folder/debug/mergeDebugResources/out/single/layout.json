@@ -1,0 +1,122 @@
+[
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-mergeDebugResources-66:\\layout\\view_offline_banner.xml",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-69:\\layout\\view_offline_banner.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-mergeDebugResources-66:\\layout\\fragment_forgot_password.xml",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-69:\\layout\\fragment_forgot_password.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-mergeDebugResources-66:\\layout\\dialog_post_alert.xml",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-69:\\layout\\dialog_post_alert.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-mergeDebugResources-66:\\layout\\fragment_profile.xml",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-69:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-mergeDebugResources-66:\\layout\\item_shelter.xml",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-69:\\layout\\item_shelter.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-mergeDebugResources-66:\\layout\\item_hazard.xml",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-69:\\layout\\item_hazard.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-mergeDebugResources-66:\\layout\\fragment_sos.xml",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-69:\\layout\\fragment_sos.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-mergeDebugResources-66:\\layout\\fragment_alerts.xml",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-69:\\layout\\fragment_alerts.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-mergeDebugResources-66:\\layout\\item_alert_compact.xml",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-69:\\layout\\item_alert_compact.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-mergeDebugResources-66:\\layout\\fragment_verify_email.xml",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-69:\\layout\\fragment_verify_email.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-mergeDebugResources-66:\\layout\\item_alert.xml",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-69:\\layout\\item_alert.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-mergeDebugResources-66:\\layout\\item_chat_user.xml",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-69:\\layout\\item_chat_user.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-mergeDebugResources-66:\\layout\\item_home_module.xml",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-69:\\layout\\item_home_module.xml"
+    },
+    {
+        "merged": "com.agcst.nexus.app-mergeDebugResources-66:/layout/dialog_add_contact.xml",
+        "source": "com.agcst.nexus.app-main-69:/layout/dialog_add_contact.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-mergeDebugResources-66:\\layout\\fragment_ai_assistant.xml",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-69:\\layout\\fragment_ai_assistant.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-mergeDebugResources-66:\\layout\\fragment_home.xml",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-69:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-mergeDebugResources-66:\\layout\\item_guide_topic.xml",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-69:\\layout\\item_guide_topic.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-mergeDebugResources-66:\\layout\\item_personal_contact.xml",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-69:\\layout\\item_personal_contact.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-mergeDebugResources-66:\\layout\\fragment_guide.xml",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-69:\\layout\\fragment_guide.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-mergeDebugResources-66:\\layout\\fragment_contacts.xml",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-69:\\layout\\fragment_contacts.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-mergeDebugResources-66:\\layout\\dialog_edit_profile.xml",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-69:\\layout\\dialog_edit_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-mergeDebugResources-66:\\layout\\fragment_login.xml",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-69:\\layout\\fragment_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-mergeDebugResources-66:\\layout\\fragment_register.xml",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-69:\\layout\\fragment_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-mergeDebugResources-66:\\layout\\fragment_splash.xml",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-69:\\layout\\fragment_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-mergeDebugResources-66:\\layout\\dialog_settings.xml",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-69:\\layout\\dialog_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-mergeDebugResources-66:\\layout\\fragment_shelters.xml",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-69:\\layout\\fragment_shelters.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-mergeDebugResources-66:\\layout\\item_chat_assistant.xml",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-69:\\layout\\item_chat_assistant.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-mergeDebugResources-66:\\layout\\item_emergency_number.xml",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-69:\\layout\\item_emergency_number.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-mergeDebugResources-66:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-69:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-mergeDebugResources-66:\\layout\\dialog_add_contact.xml",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-69:\\layout\\dialog_add_contact.xml"
+    }
+]

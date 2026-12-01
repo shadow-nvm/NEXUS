@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.agcst.nexus.data.model.UserProfileTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-01T16:42:15.361Z" hostname="SHADOW-PC" time="0.506">
+  <properties/>
+  <testcase name="legacy emergency contact parses without throwing" classname="com.agcst.nexus.data.model.UserProfileTest" time="0.394"/>
+  <testcase name="empty profile document is safe" classname="com.agcst.nexus.data.model.UserProfileTest" time="0.002"/>
+  <testcase name="cleared fields are written so a merge removes them" classname="com.agcst.nexus.data.model.UserProfileTest" time="0.012"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

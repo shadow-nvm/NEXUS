@@ -1,0 +1,8 @@
+com.agcst.nexus.app-res-0 C:\Users\abhin\Documents\Comp\The Delta Project\NEXUS\app\build\generated\res\processReleaseGoogleServices
+com.agcst.nexus.app-updated_navigation_xml-1 C:\Users\abhin\Documents\Comp\The Delta Project\NEXUS\app\build\generated\updated_navigation_xml\release
+com.agcst.nexus.app-packageReleaseResources-2 C:\Users\abhin\Documents\Comp\The Delta Project\NEXUS\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.agcst.nexus.app-packageReleaseResources-3 C:\Users\abhin\Documents\Comp\The Delta Project\NEXUS\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.agcst.nexus.app-release-4 C:\Users\abhin\Documents\Comp\The Delta Project\NEXUS\app\build\intermediates\merged_res\release\mergeReleaseResources
+com.agcst.nexus.app-main-5 C:\Users\abhin\Documents\Comp\The Delta Project\NEXUS\app\src\main\res
+com.agcst.nexus.app-release-6 C:\Users\abhin\Documents\Comp\The Delta Project\NEXUS\app\src\release\res
+gradleHome-0 C:\Users\abhin\.gradle

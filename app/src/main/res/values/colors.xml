@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand palette (light) -->
+    <color name="nexus_primary">#0B6E69</color>
+    <color name="nexus_on_primary">#FFFFFF</color>
+    <color name="nexus_primary_container">#A7F0E9</color>
+    <color name="nexus_on_primary_container">#00201E</color>
+    <color name="nexus_secondary">#5B5D72</color>
+    <color name="nexus_on_secondary">#FFFFFF</color>
+    <color name="nexus_secondary_container">#E0E0F9</color>
+    <color name="nexus_on_secondary_container">#181A2C</color>
+    <color name="nexus_tertiary">#7A4A00</color>
+    <color name="nexus_on_tertiary">#FFFFFF</color>
+    <color name="nexus_tertiary_container">#FFDDB3</color>
+    <color name="nexus_on_tertiary_container">#271900</color>
+
+    <color name="nexus_background">#F6FAF9</color>
+    <color name="nexus_on_background">#191C1C</color>
+    <color name="nexus_surface">#FFFFFF</color>
+    <color name="nexus_on_surface">#191C1C</color>
+    <color name="nexus_surface_variant">#DCE5E3</color>
+    <color name="nexus_on_surface_variant">#404947</color>
+    <color name="nexus_surface_container">#F0F4F3</color>
+    <color name="nexus_surface_container_high">#E7EEEC</color>
+    <color name="nexus_outline">#C7D0CE</color>
+    <color name="nexus_outline_variant">#DEE7E5</color>
+    <color name="nexus_error">#B3261E</color>
+    <color name="nexus_on_error">#FFFFFF</color>
+    <color name="nexus_error_container">#F9DEDC</color>
+    <color name="nexus_on_error_container">#410E0B</color>
+
+    <!-- Semantic emergency accents -->
+    <color name="nexus_red">#C62828</color>
+    <color name="nexus_red_dark">#8E0000</color>
+    <color name="nexus_red_container">#FFDAD6</color>
+    <color name="nexus_on_red_container">#410002</color>
+    <color name="nexus_amber">#F9A825</color>
+    <color name="nexus_amber_dark">#B57600</color>
+    <color name="nexus_amber_container">#FFE9B8</color>
+    <color name="nexus_on_amber_container">#2A1B00</color>
+    <color name="nexus_green">#2E7D32</color>
+    <color name="nexus_green_container">#C8F0C9</color>
+    <color name="nexus_on_green_container">#002105</color>
+    <color name="nexus_blue">#1565C0</color>
+    <color name="nexus_blue_container">#D6E7FF</color>
+    <color name="nexus_on_blue_container">#001B3F</color>
+
+    <color name="launcher_background">#0B6E69</color>
+    <color name="nexus_scrim">#66000000</color>
+    <color name="nexus_white_12">#1FFFFFFF</color>
+    <color name="nexus_white_20">#33FFFFFF</color>
+    <color name="nexus_white_70">#B3FFFFFF</color>
+    <color name="nexus_black_6">#0F000000</color>
+    <color name="nexus_black_12">#1F000000</color>
+    <color name="nexus_transparent">#00000000</color>
+
+    <color name="nexus_priority_critical_bg">#FFDAD6</color>
+    <color name="nexus_priority_critical_fg">#8E0000</color>
+    <color name="nexus_priority_high_bg">#FFE9B8</color>
+    <color name="nexus_priority_high_fg">#6A4300</color>
+    <color name="nexus_priority_medium_bg">#D6E7FF</color>
+    <color name="nexus_priority_medium_fg">#003B75</color>
+    <color name="nexus_priority_low_bg">#E1E5E4</color>
+    <color name="nexus_priority_low_fg">#3A4341</color>
+
+    <!-- Glass / liquid surfaces (Apple-style glassmorphism) -->
+    <color name="nexus_glass_surface">#E6FFFFFF</color>
+    <color name="nexus_glass_stroke">#66FFFFFF</color>
+    <color name="nexus_glass_highlight">#33FFFFFF</color>
+    <color name="nexus_glass_shadow">#14000000</color>
+    <color name="nexus_nav_glass">#F2FFFFFF</color>
+</resources>

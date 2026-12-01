@@ -1,0 +1,34 @@
+<variant
+    name="debug"
+    useSupportLibraryVectorDrawables="true"
+    package="com.agcst.nexus"
+    minSdkVersion="26"
+    targetSdkVersion="36.0"
+    debuggable="true"
+    mergedManifest="build\intermediates\merged_manifest\debug\processDebugMainManifest\AndroidManifest.xml"
+    proguardFiles="build\intermediates\default_proguard_files\global\proguard-android-optimize.txt-9.4.1"
+    partialResultsDir="build\intermediates\lint_partial_results\debug\lintAnalyzeDebug\out"
+    desugaredMethodsFiles="C:\Users\abhin\.gradle\caches\9.6.0\transforms\11fc2e56a825568758d6a292e15c8f54\transformed\D8BackportedDesugaredMethods.txt">
+  <buildFeatures
+      viewBinding="true"/>
+  <sourceProviders>
+    <sourceProvider
+        manifests="src\main\AndroidManifest.xml"
+        javaDirectories="src\main\java;src\debug\java;src\main\kotlin;src\debug\kotlin"
+        resDirectories="src\main\res;src\debug\res"
+        assetsDirectories="src\main\assets;src\debug\assets"
+        keepRulesDirectories="src\main\keepRules;src\debug\keepRules"/>
+  </sourceProviders>
+  <testSourceProviders>
+  </testSourceProviders>
+  <testFixturesSourceProviders>
+  </testFixturesSourceProviders>
+  <artifact
+      classOutputs="build\intermediates\javac\debug\compileDebugJavaWithJavac\classes;build\intermediates\built_in_kotlinc\debug\compileDebugKotlin\classes;build\intermediates\compile_r_class_jar\debug\generateDebugRFile\R.jar"
+      type="MAIN"
+      applicationId="com.agcst.nexus"
+      generatedSourceFolders="build\generated\ap_generated_sources\debug\out;build\generated\source\buildConfig\debug;build\generated\data_binding_base_class_source_out\debug\out"
+      generatedResourceFolders="build\generated\res\processDebugGoogleServices"
+      desugaredMethodsFiles="C:\Users\abhin\.gradle\caches\9.6.0\transforms\11fc2e56a825568758d6a292e15c8f54\transformed\D8BackportedDesugaredMethods.txt">
+  </artifact>
+</variant>

@@ -1,0 +1,15 @@
+local.properties
+
+# Signing secrets (optional production keystore)
+keystore.properties
+*.jks
+*.keystore
+
+# Project exclude paths
+/.gradle/
+
+# Ignore only generated debug BuildConfig.java
+/app/build/generated/source/buildConfig/debug/com/agcst/nexus/BuildConfig.java
+
+# Ignore only generated release BuildConfig.java
+/app/build/generated/source/buildConfig/release/com/agcst/nexus/BuildConfig.java

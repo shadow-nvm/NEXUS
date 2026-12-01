@@ -1,0 +1,31 @@
+<variant
+    name="debug"
+    useSupportLibraryVectorDrawables="true"
+    package="com.agcst.nexus"
+    minSdkVersion="26"
+    targetSdkVersion="36.0"
+    debuggable="true"
+    mergedManifest="build\intermediates\merged_manifest\debug\processDebugMainManifest\AndroidManifest.xml"
+    partialResultsDir="build\intermediates\android_test_lint_partial_results\debug\lintAnalyzeDebugAndroidTest\out"
+    desugaredMethodsFiles="C:\Users\abhin\.gradle\caches\9.6.0\transforms\11fc2e56a825568758d6a292e15c8f54\transformed\D8BackportedDesugaredMethods.txt">
+  <buildFeatures
+      viewBinding="true"/>
+  <sourceProviders>
+  </sourceProviders>
+  <testSourceProviders>
+    <sourceProvider
+        manifests="src\androidTest\AndroidManifest.xml"
+        javaDirectories="src\androidTest\java;src\androidTestDebug\java;src\androidTest\kotlin;src\androidTestDebug\kotlin"
+        resDirectories="src\androidTest\res;src\androidTestDebug\res"
+        assetsDirectories="src\androidTest\assets;src\androidTestDebug\assets"
+        keepRulesDirectories="src\androidTest\keepRules;src\androidTestDebug\keepRules"
+        androidTest="true"/>
+  </testSourceProviders>
+  <testFixturesSourceProviders>
+  </testFixturesSourceProviders>
+  <artifact
+      type="INSTRUMENTATION_TEST"
+      applicationId="com.agcst.nexus.test"
+      desugaredMethodsFiles="C:\Users\abhin\.gradle\caches\9.6.0\transforms\11fc2e56a825568758d6a292e15c8f54\transformed\D8BackportedDesugaredMethods.txt">
+  </artifact>
+</variant>

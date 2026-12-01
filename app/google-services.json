@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "340041750481",
+    "project_id": "debug-516cc1b5",
+    "storage_bucket": "debug-516cc1b5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:340041750481:android:777c70a1b183df68dcf2f0",
+        "android_client_info": {
+          "package_name": "com.agcst.nexus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4HPDWLthYA1TGJt2eVf8z9EyZdqIMrSU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      },
+      "client_type": 3
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginVertical="@dimen/space_5"
+    android:clickable="true"
+    android:focusable="true"
+    app:cardCornerRadius="18dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/space_16">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/imageIcon"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:background="@drawable/bg_icon_tile"
+                android:contentDescription="@null"
+                android:padding="@dimen/space_10"
+                app:tint="@color/nexus_primary" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_12"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/textTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="@style/TextAppearance.Nexus.Body"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/textMeta"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_2"
+                    android:textAppearance="@style/TextAppearance.Nexus.Caption" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/textReadBadge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_badge_pill"
+                android:backgroundTint="@color/nexus_primary_container"
+                android:paddingHorizontal="@dimen/space_8"
+                android:paddingVertical="3dp"
+                android:text="@string/guide_read"
+                android:textAppearance="@style/TextAppearance.Nexus.Caption"
+                android:textColor="@color/nexus_on_primary_container"
+                android:textSize="10sp"
+                android:visibility="gone" />
+
+            <ImageView
+                android:id="@+id/imageExpand"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:layout_marginStart="@dimen/space_6"
+                android:contentDescription="@string/cd_expand"
+                android:src="@drawable/ic_chevron_down"
+                app:tint="@color/nexus_on_surface_variant" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/expandArea"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_12"
+            android:animateLayoutChanges="true"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/textSummary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="@style/TextAppearance.Nexus.Body" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_12"
+                android:text="@string/guide_before"
+                android:textAppearance="@style/TextAppearance.Nexus.Section"
+                android:textColor="@color/nexus_primary" />
+
+            <TextView
+                android:id="@+id/textBefore"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:lineSpacingExtra="3dp"
+                android:textAppearance="@style/TextAppearance.Nexus.Body" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_10"
+                android:text="@string/guide_during"
+                android:textAppearance="@style/TextAppearance.Nexus.Section"
+                android:textColor="@color/nexus_red" />
+
+            <TextView
+                android:id="@+id/textDuring"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:lineSpacingExtra="3dp"
+                android:textAppearance="@style/TextAppearance.Nexus.Body" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_10"
+                android:text="@string/guide_after"
+                android:textAppearance="@style/TextAppearance.Nexus.Section"
+                android:textColor="@color/nexus_tertiary" />
+
+            <TextView
+                android:id="@+id/textAfter"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:lineSpacingExtra="3dp"
+                android:textAppearance="@style/TextAppearance.Nexus.Body" />
+
+            <TextView
+                android:id="@+id/textNumbersLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_10"
+                android:text="@string/guide_emergency_numbers"
+                android:textAppearance="@style/TextAppearance.Nexus.Section" />
+
+            <TextView
+                android:id="@+id/textNumbers"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_2"
+                android:autoLink="phone"
+                android:lineSpacingExtra="3dp"
+                android:textAppearance="@style/TextAppearance.Nexus.Body"
+                android:textColor="@color/nexus_primary" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/buttonMarkRead"
+                style="@style/Widget.Nexus.Button.Text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="end"
+                android:layout_marginTop="@dimen/space_4"
+                android:text="@string/guide_mark_read" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

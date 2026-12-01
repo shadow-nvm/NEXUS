@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Nexus" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/nexus_primary</item>
+        <item name="colorOnPrimary">@color/nexus_on_primary</item>
+        <item name="colorPrimaryContainer">@color/nexus_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/nexus_on_primary_container</item>
+        <item name="colorSecondary">@color/nexus_secondary</item>
+        <item name="colorOnSecondary">@color/nexus_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/nexus_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/nexus_on_secondary_container</item>
+        <item name="colorTertiary">@color/nexus_tertiary</item>
+        <item name="colorOnTertiary">@color/nexus_on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/nexus_tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/nexus_on_tertiary_container</item>
+        <item name="android:colorBackground">@color/nexus_background</item>
+        <item name="colorOnBackground">@color/nexus_on_background</item>
+        <item name="colorSurface">@color/nexus_surface</item>
+        <item name="colorOnSurface">@color/nexus_on_surface</item>
+        <item name="colorSurfaceVariant">@color/nexus_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/nexus_on_surface_variant</item>
+        <item name="colorOutline">@color/nexus_outline</item>
+        <item name="colorOutlineVariant">@color/nexus_outline_variant</item>
+        <item name="colorError">@color/nexus_error</item>
+        <item name="colorOnError">@color/nexus_on_error</item>
+        <item name="colorErrorContainer">@color/nexus_error_container</item>
+        <item name="colorOnErrorContainer">@color/nexus_on_error_container</item>
+
+        <item name="android:windowBackground">@color/nexus_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:windowAnimationStyle">@style/Animation.Nexus.Window</item>
+        <item name="android:fontFamily">sans-serif</item>
+
+        <item name="materialCardViewStyle">@style/Widget.Nexus.Card</item>
+        <item name="materialButtonStyle">@style/Widget.Nexus.Button</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Nexus.AlertDialog</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.Nexus.BottomSheet</item>
+        <item name="snackbarStyle">@style/Widget.Nexus.Snackbar</item>
+    </style>
+</resources>

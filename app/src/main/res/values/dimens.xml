@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="space_2">2dp</dimen>
+    <dimen name="space_3">3dp</dimen>
+    <dimen name="space_4">4dp</dimen>
+    <dimen name="space_5">5dp</dimen>
+    <dimen name="space_6">6dp</dimen>
+    <dimen name="space_8">8dp</dimen>
+    <dimen name="space_10">10dp</dimen>
+    <dimen name="space_12">12dp</dimen>
+    <dimen name="space_14">14dp</dimen>
+    <dimen name="space_16">16dp</dimen>
+    <dimen name="space_20">20dp</dimen>
+    <dimen name="space_24">24dp</dimen>
+    <dimen name="space_28">28dp</dimen>
+    <dimen name="space_32">32dp</dimen>
+    <dimen name="space_40">40dp</dimen>
+    <dimen name="space_48">48dp</dimen>
+    <dimen name="screen_padding">20dp</dimen>
+    <dimen name="card_radius">20dp</dimen>
+    <dimen name="card_corner_small">14dp</dimen>
+    <dimen name="touch_target">48dp</dimen>
+    <dimen name="avatar_size">96dp</dimen>
+    <dimen name="avatar_size_small">44dp</dimen>
+    <dimen name="sos_button_size">228dp</dimen>
+    <dimen name="gauge_size">116dp</dimen>
+    <dimen name="bottom_nav_height">76dp</dimen>
+    <dimen name="fab_margin">16dp</dimen>
+    <dimen name="toolbar_height">64dp</dimen>
+    <dimen name="card_stroke">1dp</dimen>
+    <dimen name="list_item_spacing">12dp</dimen>
+    <dimen name="stat_card_height">104dp</dimen>
+    <dimen name="auth_max_width">460dp</dimen>
+    <dimen name="guide_icon">40dp</dimen>
+    <dimen name="sheet_handle_width">36dp</dimen>
+    <dimen name="sheet_handle_height">4dp</dimen>
+</resources>

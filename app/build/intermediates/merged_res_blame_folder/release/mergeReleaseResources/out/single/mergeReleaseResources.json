@@ -1,0 +1,414 @@
+[
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\anim_fade_out.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\anim\\fade_out.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_bg_drag_handle.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\bg_drag_handle.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_bg_header_gradient.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\bg_header_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\layout_item_alert_compact.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\layout\\item_alert_compact.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_flashlight.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_flashlight.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\layout_dialog_settings.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\layout\\dialog_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\menu_bottom_nav.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\menu\\bottom_nav.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_location.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_location.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_phone.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_phone.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_message.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_message.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_shield.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_shield.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\layout_item_hazard.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\layout\\item_hazard.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_arrow_back.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_arrow_back.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_bg_bubble_user.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\bg_bubble_user.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_spark.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_spark.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\anim_slide_down.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\anim\\slide_down.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_profile.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_search.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\anim_slide_in_right.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\anim\\slide_in_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\layout_fragment_contacts.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\layout\\fragment_contacts.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_alerts.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_alerts.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_heart.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_heart.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\layout_fragment_register.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\layout\\fragment_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\layout_fragment_login.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\layout\\fragment_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\layout_fragment_profile.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_home.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_add.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_add.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_fire.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_fire.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\anim_nav_fade_enter.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\anim\\nav_fade_enter.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\anim_slide_out_left.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\anim\\slide_out_left.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\layout_fragment_shelters.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\layout\\fragment_shelters.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\layout_item_emergency_number.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\layout\\item_emergency_number.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_kit.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_kit.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_bg_bubble_assistant.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\bg_bubble_assistant.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\anim_nav_enter.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\anim\\nav_enter.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\anim_nav_exit.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\anim\\nav_exit.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_share.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_share.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_chevron_down.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_chevron_down.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_bg_bottom_nav_glass.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\bg_bottom_nav_glass.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\layout_fragment_ai_assistant.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\layout\\fragment_ai_assistant.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\color_nexus_nav_item.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\color\\nexus_nav_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_water.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_water.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\layout_fragment_sos.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\layout\\fragment_sos.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\layout_fragment_verify_email.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\layout\\fragment_verify_email.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\layout_dialog_add_contact.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\layout\\dialog_add_contact.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\layout_item_alert.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\layout\\item_alert.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\anim_nav_pop_exit.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\anim\\nav_pop_exit.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\color_nexus_text_input_stroke.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\color\\nexus_text_input_stroke.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\anim_item_fall_down.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\anim\\item_fall_down.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\layout_view_offline_banner.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\layout\\view_offline_banner.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_bg_sos_gradient.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\bg_sos_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_map.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_map.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\layout_item_chat_user.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\layout\\item_chat_user.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\layout_dialog_edit_profile.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\layout\\dialog_edit_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_check.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_check.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_bg_icon_tile.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\bg_icon_tile.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_sos.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_sos.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_bg_glass_card.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\bg_glass_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_bg_badge_pill.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\bg_badge_pill.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\menu_ai_menu.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\menu\\ai_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\layout_item_shelter.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\layout\\item_shelter.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\layout_dialog_post_alert.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\layout\\dialog_post_alert.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\anim_nav_pop_enter.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\anim\\nav_pop_enter.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_chevron_right.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_chevron_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_guide.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_guide.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\layout_item_home_module.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\layout\\item_home_module.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\layout_fragment_splash.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\layout\\fragment_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\anim_slide_up.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\anim\\slide_up.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_edit.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_edit.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\layout_fragment_alerts.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\layout\\fragment_alerts.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_delete.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_delete.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_shake.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_shake.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_camera.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_camera.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\anim_layout_fall_down.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\anim\\layout_fall_down.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_shelter.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_shelter.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\layout_item_personal_contact.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\layout\\item_personal_contact.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_logout.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_logout.xml"
+    },
+    {
+        "merged": "com.agcst.nexus.app-release-67:/layout_dialog_add_contact.xml.flat",
+        "source": "com.agcst.nexus.app-main-68:/layout/dialog_add_contact.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_flag.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_flag.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_info.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_info.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\layout_fragment_guide.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\layout\\fragment_guide.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\layout_fragment_home.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_settings.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_more.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_more.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_bg_circle_white_12.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\bg_circle_white_12.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\anim_fade_in.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\anim\\fade_in.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\menu_alerts_menu.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\menu\\alerts_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\anim_nav_fade_exit.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\anim\\nav_fade_exit.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\layout_item_chat_assistant.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\layout\\item_chat_assistant.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_refresh.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_refresh.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\layout_item_guide_topic.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\layout\\item_guide_topic.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_close.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_close.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_bg_offline_banner.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\bg_offline_banner.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_send.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_send.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\drawable_ic_alert_circle.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\drawable\\ic_alert_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\layout_fragment_forgot_password.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\layout\\fragment_forgot_password.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-release-67:\\menu_profile_menu.xml.flat",
+        "source": "C:\\Users\\abhin\\.gradle\\daemon\\9.6.0\\com.agcst.nexus.app-main-68:\\menu\\profile_menu.xml"
+    }
+]

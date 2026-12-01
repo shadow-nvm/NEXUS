@@ -1,0 +1,1461 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 9.4.1" type="incidents">
+
+    <incident
+        id="OldTargetApi"
+        severity="warning"
+        message="Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the `android.os.Build.VERSION_CODES` javadoc for details.">
+        <fix-replace
+            description="Update targetSdkVersion to 37"
+            oldString="36"
+            replacement="37"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="34"
+            column="9"
+            startOffset="1135"
+            endLine="34"
+            endColumn="23"
+            endOffset="1149"/>
+    </incident>
+
+    <incident
+        id="AndroidGradlePluginVersion"
+        severity="warning"
+        message="A newer version of com.android.application than 9.4.1 is available: 9.5.3">
+        <fix-replace
+            description="Replace with 9.5.3"
+            family="Update versions"
+            oldString="9.4.1"
+            replacement="9.5.3"
+            priority="0"/>
+        <location
+            file="$HOME/Documents/Comp/The Delta Project/NEXUS/gradle/libs.versions.toml"
+            line="2"
+            column="7"
+            startOffset="18"
+            endLine="2"
+            endColumn="14"
+            endOffset="25"/>
+        <map>
+            <entry
+                name="coordinate"
+                string="com.android.application"/>
+            <entry
+                name="revision"
+                string="9.5.3"/>
+        </map>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of `compileSdk` than 36 is available: 37">
+        <fix-replace
+            description="Set compileSdk to 37"
+            oldString="36"
+            replacement="37"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="29"
+            column="5"
+            startOffset="1028"
+            endLine="29"
+            endColumn="20"
+            endOffset="1043"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.core:core-ktx than 1.17.0 is available: 1.19.1">
+        <fix-replace
+            description="Change to 1.19.1"
+            family="Update versions"
+            oldString="1.17.0"
+            replacement="1.19.1"
+            priority="0"/>
+        <location
+            file="$HOME/Documents/Comp/The Delta Project/NEXUS/gradle/libs.versions.toml"
+            line="4"
+            column="11"
+            startOffset="63"
+            endLine="4"
+            endColumn="19"
+            endOffset="71"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.constraintlayout:constraintlayout than 2.2.1 is available: 2.2.2">
+        <fix-replace
+            description="Change to 2.2.2"
+            family="Update versions"
+            oldString="2.2.1"
+            replacement="2.2.2"
+            priority="0"/>
+        <location
+            file="$HOME/Documents/Comp/The Delta Project/NEXUS/gradle/libs.versions.toml"
+            line="8"
+            column="20"
+            startOffset="155"
+            endLine="8"
+            endColumn="27"
+            endOffset="162"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.fragment:fragment-ktx than 1.8.6 is available: 1.9.1">
+        <fix-replace
+            description="Change to 1.9.1"
+            family="Update versions"
+            oldString="1.8.6"
+            replacement="1.9.1"
+            priority="0"/>
+        <location
+            file="$HOME/Documents/Comp/The Delta Project/NEXUS/gradle/libs.versions.toml"
+            line="9"
+            column="12"
+            startOffset="175"
+            endLine="9"
+            endColumn="19"
+            endOffset="182"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.lifecycle:lifecycle-runtime-ktx than 2.8.7 is available: 2.11.1">
+        <fix-replace
+            description="Change to 2.11.1"
+            family="Update versions"
+            oldString="2.8.7"
+            replacement="2.11.1"
+            priority="0"/>
+        <location
+            file="$HOME/Documents/Comp/The Delta Project/NEXUS/gradle/libs.versions.toml"
+            line="10"
+            column="13"
+            startOffset="196"
+            endLine="10"
+            endColumn="20"
+            endOffset="203"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.lifecycle:lifecycle-viewmodel-ktx than 2.8.7 is available: 2.11.1">
+        <fix-replace
+            description="Change to 2.11.1"
+            family="Update versions"
+            oldString="2.8.7"
+            replacement="2.11.1"
+            priority="0"/>
+        <location
+            file="$HOME/Documents/Comp/The Delta Project/NEXUS/gradle/libs.versions.toml"
+            line="10"
+            column="13"
+            startOffset="196"
+            endLine="10"
+            endColumn="20"
+            endOffset="203"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.swiperefreshlayout:swiperefreshlayout than 1.1.0 is available: 1.2.0">
+        <fix-replace
+            description="Change to 1.2.0"
+            family="Update versions"
+            oldString="1.1.0"
+            replacement="1.2.0"
+            priority="0"/>
+        <location
+            file="$HOME/Documents/Comp/The Delta Project/NEXUS/gradle/libs.versions.toml"
+            line="13"
+            column="16"
+            startOffset="267"
+            endLine="13"
+            endColumn="23"
+            endOffset="274"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.work:work-runtime-ktx than 2.10.0 is available: 2.12.0">
+        <fix-replace
+            description="Change to 2.12.0"
+            family="Update versions"
+            oldString="2.10.0"
+            replacement="2.12.0"
+            priority="0"/>
+        <location
+            file="$HOME/Documents/Comp/The Delta Project/NEXUS/gradle/libs.versions.toml"
+            line="14"
+            column="8"
+            startOffset="283"
+            endLine="14"
+            endColumn="16"
+            endOffset="291"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of com.google.firebase:firebase-bom than 33.7.0 is available: 35.2.0">
+        <fix-replace
+            description="Change to 35.2.0"
+            family="Update versions"
+            oldString="33.7.0"
+            replacement="35.2.0"
+            priority="0"/>
+        <location
+            file="$HOME/Documents/Comp/The Delta Project/NEXUS/gradle/libs.versions.toml"
+            line="15"
+            column="15"
+            startOffset="307"
+            endLine="15"
+            endColumn="23"
+            endOffset="315"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of com.google.android.gms:play-services-location than 21.3.0 is available: 21.4.0">
+        <fix-replace
+            description="Change to 21.4.0"
+            family="Update versions"
+            oldString="21.3.0"
+            replacement="21.4.0"
+            priority="0"/>
+        <location
+            file="$HOME/Documents/Comp/The Delta Project/NEXUS/gradle/libs.versions.toml"
+            line="16"
+            column="24"
+            startOffset="340"
+            endLine="16"
+            endColumn="32"
+            endOffset="348"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-android than 1.9.0 is available: 1.11.0">
+        <fix-replace
+            description="Change to 1.11.0"
+            family="Update versions"
+            oldString="1.9.0"
+            replacement="1.11.0"
+            priority="0"/>
+        <location
+            file="$HOME/Documents/Comp/The Delta Project/NEXUS/gradle/libs.versions.toml"
+            line="17"
+            column="14"
+            startOffset="363"
+            endLine="17"
+            endColumn="21"
+            endOffset="370"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-play-services than 1.9.0 is available: 1.11.0">
+        <fix-replace
+            description="Change to 1.11.0"
+            family="Update versions"
+            oldString="1.9.0"
+            replacement="1.11.0"
+            priority="0"/>
+        <location
+            file="$HOME/Documents/Comp/The Delta Project/NEXUS/gradle/libs.versions.toml"
+            line="17"
+            column="14"
+            startOffset="363"
+            endLine="17"
+            endColumn="21"
+            endOffset="370"/>
+    </incident>
+
+    <incident
+        id="UseCompatTextViewDrawableXml"
+        severity="warning"
+        message="Use `app:drawableStartCompat` instead of `android:drawableStart`">
+        <fix-composite
+            description="Use app namespace instead of android">
+            <fix-attribute
+                description="Set drawableStartCompat=&quot;@drawable/ic_info&quot;"
+                namespace="http://schemas.android.com/apk/res-auto"
+                attribute="drawableStartCompat"
+                value="@drawable/ic_info"/>
+            <fix-attribute
+                description="Delete drawableStart"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="drawableStart"/>
+        </fix-composite>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_contacts.xml"
+            line="35"
+            column="13"
+            startOffset="1443"
+            endLine="35"
+            endColumn="54"
+            endOffset="1484"/>
+    </incident>
+
+    <incident
+        id="PluralsCandidate"
+        severity="warning"
+        message="Formatting %d followed by words (&quot;guides&quot;): This should probably be a plural rather than a string">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="174"
+            column="5"
+            startOffset="10218"
+            endLine="174"
+            endColumn="68"
+            endOffset="10281"/>
+    </incident>
+
+    <incident
+        id="PluralsCandidate"
+        severity="warning"
+        message="Formatting %d followed by words (&quot;guides&quot;): This should probably be a plural rather than a string">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="226"
+            column="5"
+            startOffset="13839"
+            endLine="226"
+            endColumn="73"
+            endOffset="13907"/>
+    </incident>
+
+    <incident
+        id="PluralsCandidate"
+        severity="warning"
+        message="Formatting %d followed by words (&quot;reports&quot;): This should probably be a plural rather than a string">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="263"
+            column="5"
+            startOffset="16174"
+            endLine="263"
+            endColumn="56"
+            endOffset="16225"/>
+    </incident>
+
+    <incident
+        id="PluralsCandidate"
+        severity="warning"
+        message="Formatting %d followed by words (&quot;alerts&quot;): This should probably be a plural rather than a string">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="279"
+            column="5"
+            startOffset="17326"
+            endLine="279"
+            endColumn="55"
+            endOffset="17376"/>
+    </incident>
+
+    <incident
+        id="PluralsCandidate"
+        severity="warning"
+        message="Formatting %d followed by words (&quot;seconds&quot;): This should probably be a plural rather than a string">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="445"
+            column="5"
+            startOffset="28974"
+            endLine="445"
+            endColumn="113"
+            endOffset="29082"/>
+    </incident>
+
+    <incident
+        id="NotifyDataSetChanged"
+        severity="warning"
+        message="It will always be more efficient to use more specific change events if you can. Rely on `notifyDataSetChanged` as a last resort.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/ui/guide/GuideAdapter.kt"
+            line="23"
+            column="9"
+            startOffset="731"
+            endLine="23"
+            endColumn="31"
+            endOffset="753"/>
+    </incident>
+
+    <incident
+        id="NotifyDataSetChanged"
+        severity="warning"
+        message="It will always be more efficient to use more specific change events if you can. Rely on `notifyDataSetChanged` as a last resort.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/ui/guide/GuideAdapter.kt"
+            line="28"
+            column="9"
+            startOffset="818"
+            endLine="28"
+            endColumn="31"
+            endOffset="840"/>
+    </incident>
+
+    <incident
+        id="ObsoleteSdkInt"
+        severity="warning"
+        message="This folder configuration (`v26`) is unnecessary; `minSdkVersion` is 26. Merge all the resources in this folder into `mipmap-anydpi`.">
+        <fix-data file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/mipmap-anydpi-v26" folderName="mipmap-anydpi" requiresApi="26"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/mipmap-anydpi-v26"/>
+    </incident>
+
+    <incident
+        id="UseCompoundDrawables"
+        severity="warning"
+        message="This tag and its children can be replaced by one `&lt;TextView/>` and a compound drawable">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_guide.xml"
+            line="89"
+            column="6"
+            startOffset="3740"
+            endLine="89"
+            endColumn="18"
+            endOffset="3752"/>
+    </incident>
+
+    <incident
+        id="UseCompoundDrawables"
+        severity="warning"
+        message="This tag and its children can be replaced by one `&lt;TextView/>` and a compound drawable">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_shelters.xml"
+            line="123"
+            column="14"
+            startOffset="5053"
+            endLine="123"
+            endColumn="26"
+            endOffset="5065"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/nexus_background` with a theme that also paints a background (inferred theme is `@style/Theme.Nexus`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="7"
+            column="5"
+            startOffset="280"
+            endLine="7"
+            endColumn="49"
+            endOffset="324"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/nexus_background` with a theme that also paints a background (inferred theme is `@style/Theme.Nexus`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_ai_assistant.xml"
+            line="6"
+            column="5"
+            startOffset="253"
+            endLine="6"
+            endColumn="49"
+            endOffset="297"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/nexus_background` with a theme that also paints a background (inferred theme is `@style/Theme.Nexus`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_alerts.xml"
+            line="6"
+            column="5"
+            startOffset="253"
+            endLine="6"
+            endColumn="49"
+            endOffset="297"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/nexus_background` with a theme that also paints a background (inferred theme is `@style/Theme.Nexus`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_contacts.xml"
+            line="6"
+            column="5"
+            startOffset="253"
+            endLine="6"
+            endColumn="49"
+            endOffset="297"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/nexus_background` with a theme that also paints a background (inferred theme is `@style/Theme.Nexus`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_forgot_password.xml"
+            line="6"
+            column="5"
+            startOffset="253"
+            endLine="6"
+            endColumn="49"
+            endOffset="297"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/nexus_background` with a theme that also paints a background (inferred theme is `@style/Theme.Nexus`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_guide.xml"
+            line="6"
+            column="5"
+            startOffset="252"
+            endLine="6"
+            endColumn="49"
+            endOffset="296"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/nexus_background` with a theme that also paints a background (inferred theme is `@style/Theme.Nexus`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_home.xml"
+            line="6"
+            column="5"
+            startOffset="252"
+            endLine="6"
+            endColumn="49"
+            endOffset="296"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/nexus_background` with a theme that also paints a background (inferred theme is `@style/Theme.Nexus`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_login.xml"
+            line="7"
+            column="5"
+            startOffset="307"
+            endLine="7"
+            endColumn="49"
+            endOffset="351"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/nexus_background` with a theme that also paints a background (inferred theme is `@style/Theme.Nexus`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_profile.xml"
+            line="6"
+            column="5"
+            startOffset="252"
+            endLine="6"
+            endColumn="49"
+            endOffset="296"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/nexus_background` with a theme that also paints a background (inferred theme is `@style/Theme.Nexus`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_register.xml"
+            line="6"
+            column="5"
+            startOffset="253"
+            endLine="6"
+            endColumn="49"
+            endOffset="297"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/nexus_background` with a theme that also paints a background (inferred theme is `@style/Theme.Nexus`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_shelters.xml"
+            line="6"
+            column="5"
+            startOffset="253"
+            endLine="6"
+            endColumn="49"
+            endOffset="297"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/nexus_red_dark` with a theme that also paints a background (inferred theme is `@style/Theme.Nexus`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_sos.xml"
+            line="6"
+            column="5"
+            startOffset="252"
+            endLine="6"
+            endColumn="47"
+            endOffset="294"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/nexus_background` with a theme that also paints a background (inferred theme is `@style/Theme.Nexus`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_verify_email.xml"
+            line="6"
+            column="5"
+            startOffset="253"
+            endLine="6"
+            endColumn="49"
+            endOffset="297"/>
+    </incident>
+
+    <incident
+        id="TooManyViews"
+        severity="warning"
+        message="`fragment_home.xml` has more than 80 views, bad for performance">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_home.xml"
+            line="649"
+            column="6"
+            startOffset="31879"
+            endLine="649"
+            endColumn="18"
+            endOffset="31891"/>
+    </incident>
+
+    <incident
+        id="SmallSp"
+        severity="warning"
+        message="Avoid using sizes smaller than `11sp`: `10sp`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_ai_assistant.xml"
+            line="99"
+            column="9"
+            startOffset="3903"
+            endLine="99"
+            endColumn="32"
+            endOffset="3926"/>
+    </incident>
+
+    <incident
+        id="SmallSp"
+        severity="warning"
+        message="Avoid using sizes smaller than `11sp`: `10sp`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_home.xml"
+            line="143"
+            column="33"
+            startOffset="7243"
+            endLine="143"
+            endColumn="56"
+            endOffset="7266"/>
+    </incident>
+
+    <incident
+        id="SmallSp"
+        severity="warning"
+        message="Avoid using sizes smaller than `11sp`: `10sp`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_home.xml"
+            line="155"
+            column="25"
+            startOffset="7817"
+            endLine="155"
+            endColumn="48"
+            endOffset="7840"/>
+    </incident>
+
+    <incident
+        id="SmallSp"
+        severity="warning"
+        message="Avoid using sizes smaller than `11sp`: `10sp`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_profile.xml"
+            line="189"
+            column="33"
+            startOffset="9594"
+            endLine="189"
+            endColumn="56"
+            endOffset="9617"/>
+    </incident>
+
+    <incident
+        id="SmallSp"
+        severity="warning"
+        message="Avoid using sizes smaller than `11sp`: `10sp`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_profile.xml"
+            line="224"
+            column="33"
+            startOffset="11387"
+            endLine="224"
+            endColumn="56"
+            endOffset="11410"/>
+    </incident>
+
+    <incident
+        id="SmallSp"
+        severity="warning"
+        message="Avoid using sizes smaller than `11sp`: `10sp`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_profile.xml"
+            line="259"
+            column="33"
+            startOffset="13149"
+            endLine="259"
+            endColumn="56"
+            endOffset="13172"/>
+    </incident>
+
+    <incident
+        id="SmallSp"
+        severity="warning"
+        message="Avoid using sizes smaller than `11sp`: `10sp`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/item_alert.xml"
+            line="34"
+            column="17"
+            startOffset="1425"
+            endLine="34"
+            endColumn="40"
+            endOffset="1448"/>
+    </incident>
+
+    <incident
+        id="SmallSp"
+        severity="warning"
+        message="Avoid using sizes smaller than `11sp`: `10sp`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/item_alert.xml"
+            line="48"
+            column="17"
+            startOffset="2123"
+            endLine="48"
+            endColumn="40"
+            endOffset="2146"/>
+    </incident>
+
+    <incident
+        id="SmallSp"
+        severity="warning"
+        message="Avoid using sizes smaller than `11sp`: `9sp`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/item_chat_assistant.xml"
+            line="53"
+            column="17"
+            startOffset="2116"
+            endLine="53"
+            endColumn="39"
+            endOffset="2138"/>
+    </incident>
+
+    <incident
+        id="SmallSp"
+        severity="warning"
+        message="Avoid using sizes smaller than `11sp`: `9sp`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/item_chat_user.xml"
+            line="42"
+            column="17"
+            startOffset="1683"
+            endLine="42"
+            endColumn="39"
+            endOffset="1705"/>
+    </incident>
+
+    <incident
+        id="SmallSp"
+        severity="warning"
+        message="Avoid using sizes smaller than `11sp`: `10sp`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/item_guide_topic.xml"
+            line="66"
+            column="17"
+            startOffset="2802"
+            endLine="66"
+            endColumn="40"
+            endOffset="2825"/>
+    </incident>
+
+    <incident
+        id="SmallSp"
+        severity="warning"
+        message="Avoid using sizes smaller than `11sp`: `10sp`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/item_shelter.xml"
+            line="66"
+            column="17"
+            startOffset="2826"
+            endLine="66"
+            endColumn="40"
+            endOffset="2849"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `Bitmap.scale` instead?">
+        <fix-replace
+            description="Replace with the scale extension function"
+            family="Replace with the scale extension function"
+            robot="true"
+            independent="true"
+            oldString="Bitmap.createScaledBitmap(&#xA;                    bitmap,&#xA;                    (bitmap.width * scale).toInt().coerceAtLeast(1),&#xA;                    (bitmap.height * scale).toInt().coerceAtLeast(1),&#xA;                    true,&#xA;                )"
+            replacement="bitmap.scale((bitmap.width * scale).toInt().coerceAtLeast(1), (bitmap.height * scale).toInt().coerceAtLeast(1), )"
+            reformat="value"
+            imports="androidx.core.graphics.scale"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/core/AvatarStore.kt"
+                startOffset="906"
+                endOffset="1143"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/core/AvatarStore.kt"
+            line="27"
+            column="17"
+            startOffset="906"
+            endLine="32"
+            endColumn="18"
+            endOffset="1143"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `String.toUri` instead?">
+        <fix-replace
+            description="Replace with the toUri extension function"
+            family="Replace with the toUri extension function"
+            robot="true"
+            independent="true"
+            oldString="Uri.parse(&quot;tel:${phone.digitsOnly()}&quot;)"
+            replacement="&quot;tel:${phone.digitsOnly()}&quot;.toUri()"
+            reformat="value"
+            imports="androidx.core.net.toUri"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/core/Extensions.kt"
+                startOffset="4139"
+                endOffset="4177"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/core/Extensions.kt"
+            line="137"
+            column="40"
+            startOffset="4139"
+            endLine="137"
+            endColumn="78"
+            endOffset="4177"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `String.toUri` instead?">
+        <fix-replace
+            description="Replace with the toUri extension function"
+            family="Replace with the toUri extension function"
+            robot="true"
+            independent="true"
+            oldString="Uri.parse(&quot;smsto:${phone.digitsOnly()}&quot;)"
+            replacement="&quot;smsto:${phone.digitsOnly()}&quot;.toUri()"
+            reformat="value"
+            imports="androidx.core.net.toUri"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/core/Extensions.kt"
+                startOffset="4448"
+                endOffset="4488"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/core/Extensions.kt"
+            line="148"
+            column="15"
+            startOffset="4448"
+            endLine="148"
+            endColumn="55"
+            endOffset="4488"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `String.toUri` instead?">
+        <fix-replace
+            description="Replace with the toUri extension function"
+            family="Replace with the toUri extension function"
+            robot="true"
+            independent="true"
+            oldString="Uri.parse(url)"
+            replacement="url.toUri()"
+            reformat="value"
+            imports="androidx.core.net.toUri"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/core/Extensions.kt"
+                startOffset="5335"
+                endOffset="5349"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/core/Extensions.kt"
+            line="179"
+            column="40"
+            startOffset="5335"
+            endLine="179"
+            endColumn="54"
+            endOffset="5349"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `String.toUri` instead?">
+        <fix-replace
+            description="Replace with the toUri extension function"
+            family="Replace with the toUri extension function"
+            robot="true"
+            independent="true"
+            oldString="Uri.parse(&quot;geo:$latitude,$longitude?q=$encoded&quot;)"
+            replacement="&quot;geo:$latitude,$longitude?q=$encoded&quot;.toUri()"
+            reformat="value"
+            imports="androidx.core.net.toUri"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/core/Extensions.kt"
+                startOffset="5703"
+                endOffset="5751"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/core/Extensions.kt"
+            line="191"
+            column="9"
+            startOffset="5703"
+            endLine="191"
+            endColumn="57"
+            endOffset="5751"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `String.toUri` instead?">
+        <fix-replace
+            description="Replace with the toUri extension function"
+            family="Replace with the toUri extension function"
+            robot="true"
+            independent="true"
+            oldString="Uri.parse(&quot;geo:0,0?q=$encoded&quot;)"
+            replacement="&quot;geo:0,0?q=$encoded&quot;.toUri()"
+            reformat="value"
+            imports="androidx.core.net.toUri"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/core/Extensions.kt"
+                startOffset="5773"
+                endOffset="5804"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/core/Extensions.kt"
+            line="193"
+            column="9"
+            startOffset="5773"
+            endLine="193"
+            endColumn="40"
+            endOffset="5804"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `String.toColorInt` instead?">
+        <fix-replace
+            description="Replace with the toColorInt extension function"
+            family="Replace with the toColorInt extension function"
+            robot="true"
+            independent="true"
+            oldString="Color.parseColor(&quot;#66FFFFFF&quot;)"
+            replacement="&quot;#66FFFFFF&quot;.toColorInt()"
+            reformat="value"
+            imports="androidx.core.graphics.toColorInt"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/ui/widget/SosHoldButton.kt"
+                startOffset="1419"
+                endOffset="1448"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/ui/widget/SosHoldButton.kt"
+            line="43"
+            column="17"
+            startOffset="1419"
+            endLine="43"
+            endColumn="46"
+            endOffset="1448"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `String.toColorInt` instead?">
+        <fix-replace
+            description="Replace with the toColorInt extension function"
+            family="Replace with the toColorInt extension function"
+            robot="true"
+            independent="true"
+            oldString="Color.parseColor(&quot;#66FFFFFF&quot;)"
+            replacement="&quot;#66FFFFFF&quot;.toColorInt()"
+            reformat="value"
+            imports="androidx.core.graphics.toColorInt"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/ui/widget/SosHoldButton.kt"
+                startOffset="1419"
+                endOffset="1448"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/ui/widget/SosHoldButton.kt"
+            line="43"
+            column="17"
+            startOffset="1419"
+            endLine="43"
+            endColumn="46"
+            endOffset="1448"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `String.toColorInt` instead?">
+        <fix-replace
+            description="Replace with the toColorInt extension function"
+            family="Replace with the toColorInt extension function"
+            robot="true"
+            independent="true"
+            oldString="Color.parseColor(&quot;#E6FFFFFF&quot;)"
+            replacement="&quot;#E6FFFFFF&quot;.toColorInt()"
+            reformat="value"
+            imports="androidx.core.graphics.toColorInt"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/ui/widget/SosHoldButton.kt"
+                startOffset="2070"
+                endOffset="2099"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/ui/widget/SosHoldButton.kt"
+            line="59"
+            column="17"
+            startOffset="2070"
+            endLine="59"
+            endColumn="46"
+            endOffset="2099"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `String.toColorInt` instead?">
+        <fix-replace
+            description="Replace with the toColorInt extension function"
+            family="Replace with the toColorInt extension function"
+            robot="true"
+            independent="true"
+            oldString="Color.parseColor(&quot;#E6FFFFFF&quot;)"
+            replacement="&quot;#E6FFFFFF&quot;.toColorInt()"
+            reformat="value"
+            imports="androidx.core.graphics.toColorInt"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/ui/widget/SosHoldButton.kt"
+                startOffset="2070"
+                endOffset="2099"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/ui/widget/SosHoldButton.kt"
+            line="59"
+            column="17"
+            startOffset="2070"
+            endLine="59"
+            endColumn="46"
+            endOffset="2099"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `String.toColorInt` instead?">
+        <fix-replace
+            description="Replace with the toColorInt extension function"
+            family="Replace with the toColorInt extension function"
+            robot="true"
+            independent="true"
+            oldString="Color.parseColor(&quot;#FF5A4E&quot;)"
+            replacement="&quot;#FF5A4E&quot;.toColorInt()"
+            reformat="value"
+            imports="androidx.core.graphics.toColorInt"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/ui/widget/SosHoldButton.kt"
+                startOffset="4024"
+                endOffset="4051"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/ui/widget/SosHoldButton.kt"
+            line="129"
+            column="17"
+            startOffset="4024"
+            endLine="129"
+            endColumn="44"
+            endOffset="4051"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `String.toColorInt` instead?">
+        <fix-replace
+            description="Replace with the toColorInt extension function"
+            family="Replace with the toColorInt extension function"
+            robot="true"
+            independent="true"
+            oldString="Color.parseColor(&quot;#FF5A4E&quot;)"
+            replacement="&quot;#FF5A4E&quot;.toColorInt()"
+            reformat="value"
+            imports="androidx.core.graphics.toColorInt"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/ui/widget/SosHoldButton.kt"
+                startOffset="4024"
+                endOffset="4051"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/ui/widget/SosHoldButton.kt"
+            line="129"
+            column="17"
+            startOffset="4024"
+            endLine="129"
+            endColumn="44"
+            endOffset="4051"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `String.toColorInt` instead?">
+        <fix-replace
+            description="Replace with the toColorInt extension function"
+            family="Replace with the toColorInt extension function"
+            robot="true"
+            independent="true"
+            oldString="Color.parseColor(&quot;#D32F2F&quot;)"
+            replacement="&quot;#D32F2F&quot;.toColorInt()"
+            reformat="value"
+            imports="androidx.core.graphics.toColorInt"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/ui/widget/SosHoldButton.kt"
+                startOffset="4069"
+                endOffset="4096"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/ui/widget/SosHoldButton.kt"
+            line="130"
+            column="17"
+            startOffset="4069"
+            endLine="130"
+            endColumn="44"
+            endOffset="4096"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `String.toColorInt` instead?">
+        <fix-replace
+            description="Replace with the toColorInt extension function"
+            family="Replace with the toColorInt extension function"
+            robot="true"
+            independent="true"
+            oldString="Color.parseColor(&quot;#D32F2F&quot;)"
+            replacement="&quot;#D32F2F&quot;.toColorInt()"
+            reformat="value"
+            imports="androidx.core.graphics.toColorInt"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/ui/widget/SosHoldButton.kt"
+                startOffset="4069"
+                endOffset="4096"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/ui/widget/SosHoldButton.kt"
+            line="130"
+            column="17"
+            startOffset="4069"
+            endLine="130"
+            endColumn="44"
+            endOffset="4096"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `String.toColorInt` instead?">
+        <fix-replace
+            description="Replace with the toColorInt extension function"
+            family="Replace with the toColorInt extension function"
+            robot="true"
+            independent="true"
+            oldString="Color.parseColor(&quot;#8E0000&quot;)"
+            replacement="&quot;#8E0000&quot;.toColorInt()"
+            reformat="value"
+            imports="androidx.core.graphics.toColorInt"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/ui/widget/SosHoldButton.kt"
+                startOffset="4114"
+                endOffset="4141"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/ui/widget/SosHoldButton.kt"
+            line="131"
+            column="17"
+            startOffset="4114"
+            endLine="131"
+            endColumn="44"
+            endOffset="4141"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `String.toColorInt` instead?">
+        <fix-replace
+            description="Replace with the toColorInt extension function"
+            family="Replace with the toColorInt extension function"
+            robot="true"
+            independent="true"
+            oldString="Color.parseColor(&quot;#8E0000&quot;)"
+            replacement="&quot;#8E0000&quot;.toColorInt()"
+            reformat="value"
+            imports="androidx.core.graphics.toColorInt"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/ui/widget/SosHoldButton.kt"
+                startOffset="4114"
+                endOffset="4141"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/ui/widget/SosHoldButton.kt"
+            line="131"
+            column="17"
+            startOffset="4114"
+            endLine="131"
+            endColumn="44"
+            endOffset="4141"/>
+    </incident>
+
+    <incident
+        id="ClickableViewAccessibility"
+        severity="warning"
+        message="`onTouch` lambda should call `View#performClick` when a click is detected">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/ui/widget/SosHoldButton.kt"
+            line="75"
+            column="28"
+            startOffset="2575"
+            endLine="75"
+            endColumn="45"
+            endOffset="2592"/>
+    </incident>
+
+    <incident
+        id="ClickableViewAccessibility"
+        severity="warning"
+        message="`SosHoldButton#onTouchEvent` should call `SosHoldButton#performClick` when a click is detected">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/ui/widget/SosHoldButton.kt"
+            line="187"
+            column="18"
+            startOffset="6037"
+            endLine="187"
+            endColumn="30"
+            endOffset="6049"/>
+    </incident>
+
+    <incident
+        id="ConstantLocale"
+        severity="warning"
+        message="Assigning `Locale.getDefault()` to a final static field is suspicious; this code will not work correctly if the user changes locale while the app is running">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/ui/assistant/ChatAdapter.kt"
+            line="59"
+            column="51"
+            startOffset="2196"
+            endLine="59"
+            endColumn="70"
+            endOffset="2215"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/ui/profile/ProfileFragment.kt"
+            line="131"
+            column="35"
+            startOffset="4968"
+            endLine="131"
+            endColumn="77"
+            endOffset="5010"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Number formatting does not take into account locale settings. Consider using `String.format` instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/agcst/nexus/ui/profile/ProfileFragment.kt"
+            line="299"
+            column="43"
+            startOffset="12786"
+            endLine="299"
+            endColumn="77"
+            endOffset="12820"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Add someone you can call in an emergency. They appear in your profile.&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/dialog_add_contact.xml"
+            line="26"
+            column="13"
+            startOffset="1022"
+            endLine="26"
+            endColumn="98"
+            endOffset="1107"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;0&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_home.xml"
+            line="338"
+            column="29"
+            startOffset="16966"
+            endLine="338"
+            endColumn="45"
+            endOffset="16982"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;0&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_home.xml"
+            line="371"
+            column="29"
+            startOffset="18544"
+            endLine="371"
+            endColumn="45"
+            endOffset="18560"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;0&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_home.xml"
+            line="408"
+            column="29"
+            startOffset="20319"
+            endLine="408"
+            endColumn="45"
+            endOffset="20335"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;0/0&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_home.xml"
+            line="441"
+            column="29"
+            startOffset="21854"
+            endLine="441"
+            endColumn="47"
+            endOffset="21872"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;0&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_profile.xml"
+            line="179"
+            column="33"
+            startOffset="9019"
+            endLine="179"
+            endColumn="49"
+            endOffset="9035"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;0&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_profile.xml"
+            line="214"
+            column="33"
+            startOffset="10815"
+            endLine="214"
+            endColumn="49"
+            endOffset="10831"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;0/0&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_profile.xml"
+            line="249"
+            column="33"
+            startOffset="12571"
+            endLine="249"
+            endColumn="51"
+            endOffset="12589"/>
+    </incident>
+
+</incidents>

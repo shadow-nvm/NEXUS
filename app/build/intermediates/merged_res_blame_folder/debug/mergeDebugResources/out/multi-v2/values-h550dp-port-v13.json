@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.agcst.nexus.app-mergeDebugResources-65:/values-h550dp-port-v13/values-h550dp-port-v13.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\abhin\\.gradle\\caches\\9.6.0\\transforms\\a1a6a1a705d0169c02bb0fa4fdd29727\\transformed\\material-1.14.0\\res\\values-h550dp-port-v13\\values-h550dp-port-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "64",
+                        "endOffsets": "115"
+                    }
+                }
+            ]
+        }
+    ]
+}

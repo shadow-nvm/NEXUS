@@ -1,0 +1,74 @@
+rules_version = '2';
+
+// NEXUS Firestore rules.
+// Paste this into Firebase Console -> Firestore Database -> Rules -> Publish.
+// They let every signed-in user read community alerts, while limiting profile writes to the
+// owner and alert edits to the author (reports are the one controlled exception).
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function owns(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+
+    match /users/{uid} {
+      allow read: if owns(uid);
+
+      allow create: if owns(uid)
+        && request.resource.data.uid == uid
+        && request.resource.data.email is string
+        && request.resource.data.email.size() <= 254
+        && request.resource.data.name is string
+        && request.resource.data.name.size() <= 120
+        && request.resource.data.role is string
+        && request.resource.data.role in [
+          'CITIZEN', 'VOLUNTEER', 'NGO', 'HOSPITAL',
+          'AUTHORITY', 'STUDENT', 'TEACHER'
+        ];
+
+      allow update: if owns(uid)
+        && request.resource.data.uid == resource.data.uid
+        // The role is fixed at registration. Accounts created before the role field
+        // existed are allowed to write it once during the profile repair.
+        && (!('role' in resource.data) || request.resource.data.role == resource.data.role);
+
+      allow delete: if false;
+    }
+
+    match /support_requests/{alertId} {
+      allow read: if signedIn();
+
+      allow create: if signedIn()
+        && request.resource.data.createdByUid == request.auth.uid
+        && request.resource.data.title is string
+        && request.resource.data.title.size() >= 4
+        && request.resource.data.title.size() <= 300
+        && request.resource.data.details is string
+        && request.resource.data.details.size() <= 10000
+        && request.resource.data.module is string
+        && request.resource.data.status == 'OPEN';
+
+      allow update: if signedIn() && (
+        // The author can progress or edit their own alert.
+        (resource.data.createdByUid == request.auth.uid
+          && request.resource.data.createdByUid == resource.data.createdByUid)
+        ||
+        // Any signed-in user can report once. Only the counter and reporter list may move,
+        // and the reporter must add their own uid.
+        (request.resource.data.createdByUid == resource.data.createdByUid
+          && request.resource.data.diff(resource.data)
+            .affectedKeys().hasOnly(['reportCount', 'reportedBy'])
+          && request.resource.data.reportCount == (
+            ('reportCount' in resource.data) ? resource.data.reportCount + 1 : 1
+          )
+          && request.auth.uid in request.resource.data.reportedBy)
+      );
+
+      allow delete: if signedIn() && resource.data.createdByUid == request.auth.uid;
+    }
+  }
+}
